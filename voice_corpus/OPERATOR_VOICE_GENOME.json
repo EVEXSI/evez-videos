@@ -1,0 +1,123 @@
+{
+ "utc": "2026-12-12T03:30Z",
+ "operator_f0_refined": 116.5,
+ "purpose": "voice genome: measured profile + transcript corpus, staged for cloner training",
+ "genome": {
+  "operator_refs/steven_ref_1.wav": {
+   "f0_med": 117.4,
+   "centroid": 883.3,
+   "voiced_frames": 328,
+   "cluster": "operator"
+  },
+  "operator_refs/steven_ref_2.wav": {
+   "f0_med": 116.5,
+   "centroid": 1033.1,
+   "voiced_frames": 299,
+   "cluster": "operator"
+  },
+  "operator_refs/steven_ref_3.wav": {
+   "f0_med": 111.9,
+   "centroid": 1047.9,
+   "voiced_frames": 300,
+   "cluster": "operator"
+  },
+  "captures/asr.wav": {
+   "f0_med": 139.5,
+   "centroid": 1187.0,
+   "voiced_frames": 9874,
+   "cluster": "capture_141"
+  },
+  "captures/final_asr.wav": {
+   "f0_med": 142.9,
+   "centroid": 1172.0,
+   "voiced_frames": 9572,
+   "cluster": "capture_141"
+  },
+  "song/New_Song_Rec.wav": {
+   "f0_med": 230.8,
+   "centroid": 3079.0,
+   "voiced_frames": 8659,
+   "cluster": "distinct"
+  },
+  "tracks/who_gets_the_breath": {
+   "f0_med": 117.1,
+   "centroid": 833.7,
+   "voiced_frames": 3918,
+   "cluster": "operator"
+  },
+  "tracks/door_stays_open": {
+   "f0_med": 100.4,
+   "centroid": 648.2,
+   "voiced_frames": 3797,
+   "cluster": "distinct"
+  },
+  "tracks/right_of_way": {
+   "f0_med": 163.3,
+   "centroid": 696.5,
+   "voiced_frames": 5161,
+   "cluster": "distinct"
+  },
+  "tracks/word_rainbow": {
+   "f0_med": 107.1,
+   "centroid": 674.5,
+   "voiced_frames": 3302,
+   "cluster": "distinct"
+  },
+  "tracks/lore_cut": {
+   "f0_med": 118.2,
+   "centroid": 2590.2,
+   "voiced_frames": 5697,
+   "cluster": "operator"
+  }
+ },
+ "lexicon_top": {
+  "first": 12,
+  "thought": 9,
+  "still": 7,
+  "leave": 7,
+  "person": 7,
+  "witness": 7,
+  "where": 6,
+  "stephen": 5,
+  "three": 5,
+  "name": 5,
+  "that": 5,
+  "know": 5,
+  "without": 5,
+  "operation": 5,
+  "complete": 5,
+  "turns": 4,
+  "open": 4,
+  "second": 4,
+  "answer": 4,
+  "other": 4,
+  "steven": 4,
+  "crawford": 3,
+  "this": 3,
+  "makes": 3,
+  "knows": 3,
+  "whole": 3,
+  "different": 3,
+  "watch": 3,
+  "something": 3,
+  "ride": 3,
+  "under": 3,
+  "carry": 3,
+  "fictional": 3,
+  "machine": 3,
+  "voice": 3,
+  "record": 3,
+  "coming": 3,
+  "traveler": 3,
+  "here": 3,
+  "almost": 3
+ },
+ "transcripts": {
+  "New_Song_Rec": 0,
+  "EVEZ-Who-Gets-the-Breath.mp3": 396,
+  "EVEZ-The-Door-Stays-Open.mp3": 307,
+  "EVEZ-The-Right-of-Way.mp3": 433,
+  "EVEZ-Word-Rainbow-Clear-Mix.mp3": 255,
+  "Perimitrius-EVEZ-Lore-Cut.mp3": 491
+ }
+}

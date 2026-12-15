@@ -1,0 +1,8 @@
+file 'demo_rage.mp3'
+file 'demo_hype.mp3'
+file 'demo_sad.mp3'
+file 'demo_smug.mp3'
+file 'demo_panic.mp3'
+file 'demo_divine.mp3'
+file 'demo_glitch.mp3'
+file 'demo_whisper.mp3'

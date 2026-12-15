@@ -1,0 +1,60 @@
+{
+ "operator_f0": 116.5,
+ "tuned_utc": "2026-12-12T03:16:21Z",
+ "members": {
+  "bass": {
+   "base_f0": 103.9,
+   "target_f0": 103.8,
+   "correction_st": -0.28,
+   "residual_st": -0.02
+  },
+  "britfem": {
+   "base_f0": 138.7,
+   "target_f0": 138.5,
+   "correction_st": -5.77,
+   "residual_st": -0.02
+  },
+  "paddy": {
+   "base_f0": 130.4,
+   "target_f0": 130.8,
+   "correction_st": -1.85,
+   "residual_st": 0.04
+  },
+  "witness": {
+   "base_f0": 123.1,
+   "target_f0": 123.4,
+   "correction_st": 1.05,
+   "residual_st": 0.05
+  },
+  "frog": {
+   "base_f0": 124.4,
+   "target_f0": 123.4,
+   "correction_st": 2.92,
+   "residual_st": -0.13
+  },
+  "steel": {
+   "base_f0": 110.1,
+   "target_f0": 110.0,
+   "correction_st": -3.46,
+   "residual_st": -0.02
+  },
+  "maxhead": {
+   "base_f0": 117.1,
+   "target_f0": 116.5,
+   "correction_st": -0.04,
+   "residual_st": -0.08
+  },
+  "feral": {
+   "base_f0": 135.6,
+   "target_f0": 138.5,
+   "correction_st": 4.11,
+   "residual_st": 0.37
+  },
+  "dub": {
+   "base_f0": 110.1,
+   "target_f0": 110.0,
+   "correction_st": 0.18,
+   "residual_st": -0.02
+  }
+ }
+}

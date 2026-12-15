@@ -1,0 +1,51 @@
+{
+ "measured_utc": "2026-12-12",
+ "operator_center_f0": 116.5,
+ "fingerprints": {
+  "steven_ref_1.wav": {
+   "median_f0_hz": 117.4,
+   "f0_p10_hz": 78.2,
+   "f0_p90_hz": 142.9,
+   "spectral_centroid_hz": 883.3,
+   "voiced_frames": 328,
+   "sr": 24000,
+   "dur_s": 15.0
+  },
+  "steven_ref_2.wav": {
+   "median_f0_hz": 116.5,
+   "f0_p10_hz": 82.1,
+   "f0_p90_hz": 143.7,
+   "spectral_centroid_hz": 1033.1,
+   "voiced_frames": 299,
+   "sr": 24000,
+   "dur_s": 15.0
+  },
+  "steven_ref_3.wav": {
+   "median_f0_hz": 111.9,
+   "f0_p10_hz": 79.5,
+   "f0_p90_hz": 145.5,
+   "spectral_centroid_hz": 1047.9,
+   "voiced_frames": 300,
+   "sr": 24000,
+   "dur_s": 15.0
+  },
+  "evez/evez-x/asr.wav": {
+   "median_f0_hz": 139.5,
+   "f0_p10_hz": 87.3,
+   "f0_p90_hz": 352.9,
+   "spectral_centroid_hz": 1187.0,
+   "voiced_frames": 9874,
+   "sr": 24000,
+   "dur_s": 270.09
+  },
+  "evez/not-for-sale/final_asr.wav": {
+   "median_f0_hz": 142.9,
+   "f0_p10_hz": 88.9,
+   "f0_p90_hz": 352.9,
+   "spectral_centroid_hz": 1172.0,
+   "voiced_frames": 9572,
+   "sr": 24000,
+   "dur_s": 257.18
+  }
+ }
+}

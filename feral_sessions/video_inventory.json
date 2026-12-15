@@ -1,0 +1,93 @@
+{
+  "videos": [
+    {
+      "path": "/opt/data/videos/render/garden_25mb.mp4",
+      "bytes": 47490992
+    },
+    {
+      "path": "/opt/data/videos/render/garden_tg.mp4",
+      "bytes": 80370986
+    },
+    {
+      "path": "/opt/data/videos/render/evez_ascii_video.mp4",
+      "bytes": 40250006
+    },
+    {
+      "path": "/opt/data/videos/render/title_card.mp4",
+      "bytes": 24780
+    },
+    {
+      "path": "/opt/data/videos/render/evezart_documentary_32.mp4",
+      "bytes": 44158526
+    },
+    {
+      "path": "/opt/data/videos/render/garden_gh.mp4",
+      "bytes": 92420671
+    },
+    {
+      "path": "/opt/data/videos/render/clip_00.mp4",
+      "bytes": 54981946
+    },
+    {
+      "path": "/opt/data/videos/render/clip_01.mp4",
+      "bytes": 26836029
+    },
+    {
+      "path": "/opt/data/videos/render/clip_03.mp4",
+      "bytes": 1373040
+    },
+    {
+      "path": "/opt/data/videos/render/end_card.mp4",
+      "bytes": 19426
+    },
+    {
+      "path": "/opt/data/videos/render/clip_02.mp4",
+      "bytes": 58001896
+    },
+    {
+      "path": "/opt/data/videos/render/garden_email.mp4",
+      "bytes": 22154731
+    },
+    {
+      "path": "/opt/data/videos/render/evezart_documentary.mp4",
+      "bytes": 174199861
+    },
+    {
+      "path": "/opt/data/videos/render/strange_attractor_garden.mp4",
+      "bytes": 133048006
+    },
+    {
+      "path": "/opt/data/videos/render/evezart_documentary_28.mp4",
+      "bytes": 79982081
+    },
+    {
+      "path": "/opt/data/videos/render/evez_ascii_25mb.mp4",
+      "bytes": 17353987
+    },
+    {
+      "path": "/opt/data/cache/documents/native-inputs/a2b9e3bfa3aa1378b28cc9f81efcf10fa1d0cbb3284c6537383eb582cabeec02/relay_media_1lik3pa5.mp4",
+      "bytes": 6051760
+    },
+    {
+      "path": "/opt/data/cache/documents/native-inputs/22b384d5d820786e8a6d1933696b5c1a0bdd7b4a2c28bfc2eb02f55ee07ea065/relay_media_m_gjj7g3.mp4",
+      "bytes": 6571452
+    },
+    {
+      "path": "/opt/data/cache/documents/native-inputs/8cdc472f399d2b0404c6cd8dc2ebcfaae5b185eb9c0918fe0294348e2ac483c4/relay_media_njv9tydb.mp4",
+      "bytes": 17079575
+    },
+    {
+      "path": "/opt/data/cron/output/evezart_documentary_32.mp4",
+      "bytes": 44158526
+    }
+  ],
+  "excluded_directories": [
+    ".git",
+    "node_modules",
+    ".venv",
+    "installs"
+  ],
+  "errors": [
+    "[Errno 13] Permission denied: '/opt/data/lost+found'"
+  ]
+}

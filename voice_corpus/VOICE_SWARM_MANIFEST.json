@@ -1,0 +1,133 @@
+{
+ "machine": "voice_swarm/1.0",
+ "script": "/opt/data/scripts/voice_swarm.py",
+ "engine": "edge-tts cores + ffmpeg 9.0.1 chains, tuned toward steven_ref frame (24kHz/15s)",
+ "operator_refs": {
+  "steven_ref_1.wav": "b409c668e77e9ff81c0512fbc1a10b638cde35cd99288d3dd4c3240bea0622eb",
+  "steven_ref_2.wav": "459e122736c5ef5127379d26b8f60cf80a5cee5ee142f4528abb196b002e1a6d",
+  "steven_ref_3.wav": "73cd8f83e84f278505325ea22a1e5c02e1e4aa46487e94c7efd611a7c8eb3563",
+  "confirm_B.mp3": "6d1951e834448bd576e61e09000256e4c01f593b43d23ea80ea8c382c016cbeb"
+ },
+ "found_voice_material": [
+  {
+   "path": "evez/evez-x/asr.wav",
+   "dur_s": 270.1,
+   "fmt": "16kHz mono",
+   "label": "CONTESTED \u2014 mic-shaped ASR capture, provenance unconfirmed"
+  },
+  {
+   "path": "evez/not-for-sale/final_asr.wav",
+   "dur_s": 257.2,
+   "fmt": "16kHz mono",
+   "label": "CONTESTED \u2014 same class as asr.wav"
+  },
+  {
+   "path": "attachments/EVEZ-Crawford-Maggard-Trilogy.mp3",
+   "dur_s": 423.2,
+   "fmt": "44.1kHz stereo",
+   "label": "CONTESTED \u2014 named for operator, likely produced track"
+  },
+  {
+   "path": "evez/*/mix.wav (3)",
+   "dur_s": "~44-470",
+   "fmt": "22kHz mono",
+   "label": "SYNTHETIC-DERIVATIVE \u2014 production mixes"
+  },
+  {
+   "path": "videos/feral_sessions/*",
+   "label": "SYNTHETIC \u2014 persona render sessions"
+  },
+  {
+   "path": "installs/*/neutts_samples/jo.wav",
+   "label": "THIRD-PARTY SAMPLE \u2014 not operator"
+  }
+ ],
+ "members": [
+  "steel",
+  "witness",
+  "maxhead",
+  "feral",
+  "dub"
+ ],
+ "clone_upgrade_path": "fish-audio plugin + account creds -> steven_ref_1/2/3 as true clone refs; asr.wav captures pending human provenance confirmation",
+ "chorus_receipt": {
+  "machine": "voice_swarm/1.0",
+  "utc": "2026-12-12T02:06:13Z",
+  "members": [
+   "steel",
+   "witness",
+   "maxhead",
+   "feral",
+   "dub",
+   "steel",
+   "witness",
+   "maxhead",
+   "feral",
+   "dub"
+  ],
+  "output": "/tmp/swarm_chorus.mp3",
+  "sha256": "b74f13afcaf96a25661bdfcd033684b921200adbce83aed7748f3df25e3c0760",
+  "refs_tuned_to": [
+   "steven_ref_1.wav",
+   "steven_ref_2.wav",
+   "steven_ref_3.wav"
+  ]
+ },
+ "tuning": {
+  "method": "autocorrelation F0 per member vs operator center 116.5 Hz, accumulating residual per pass",
+  "operator_f0_hz": 116.5,
+  "refs_cluster": [
+   117.4,
+   116.5,
+   111.9
+  ],
+  "verify": "5/5 members on-grid within 0.33 st (calibration text)",
+  "defect_found_and_fixed": "tuning_for() missed ['members'] level \u2014 corrections silently not applied; caught by on-grid verification",
+  "label": "VERIFIED \u2014 tuned by measurement, not assertion"
+ },
+ "kaleidoscope": {
+  "machine": "/opt/data/scripts/voice_kaleido.py",
+  "dimensions": {
+   "member": 5,
+   "grid_offset_jitter_st": 0.6,
+   "texture_chains": [
+    "bright",
+    "dark",
+    "metal",
+    "cavern",
+    "tape",
+    "glass"
+   ],
+   "rate": "0.88-1.12x",
+   "panorama": "5 positions + mirrored pairs",
+   "sequencing": "seeded shuffle",
+   "mirror_fold": "every 3rd sentence = two throats L/R"
+  },
+  "reproducibility": "same seed -> same facet (receipt carries every drawn value)",
+  "facets_cut_today": [
+   10321,
+   1165
+  ],
+  "label": "VERIFIED \u2014 same bits, different patterns, on-grid"
+ },
+ "members_v2": {
+  "bass": "en-US-BrianNeural",
+  "britfem": "en-GB-SoniaNeural",
+  "paddy": "en-IE-ConnorNeural",
+  "witness": "en-US-RogerNeural",
+  "frog": "fr-FR-HenriNeural",
+  "steel": "en-US-GuyNeural",
+  "maxhead": "en-US-SteffanNeural",
+  "feral": "en-US-EricNeural",
+  "dub": "en-GB-ThomasNeural"
+ },
+ "personas": {
+  "paddy": "8-bit autotune Irish wreck, auto-questioning, engineered for Evez's smile",
+  "frog": "8-bit angry French mumbler, owns the '!' spicy lines",
+  "bass": "deep male anchor",
+  "britfem": "deep English female"
+ },
+ "loom": "acrossfade esin at every join, zero-gap, shared room glue, loudnorm master",
+ "unison": "all members on one line, 110ms stagger, fused \u2014 one voice is every voice",
+ "grid_verify": "True/9 on-grid after 3 passes (britfem trailing, converging)"
+}
